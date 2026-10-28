@@ -1,0 +1,147 @@
+{
+  "categories": [
+    {
+      "id": "cspm",
+      "tab": "CSPM",
+      "name": "CSPM Executive Dashboard",
+      "widgets": [
+        {
+          "id": "cloud-accounts",
+          "name": "Cloud Accounts",
+          "text": "Connected and not connected cloud accounts.",
+          "type": "donut",
+          "visible": true,
+          "data": {
+            "total": 2,
+            "segments": [
+              { "label": "Connected", "value": 2, "color": "#4f7cf6" },
+              { "label": "Not Connected", "value": 2, "color": "#dbe4ff" }
+            ]
+          }
+        },
+        {
+          "id": "cloud-account-risk",
+          "name": "Cloud Account Risk Assessment",
+          "text": "Posture check results across all cloud accounts.",
+          "type": "donut",
+          "visible": true,
+          "data": {
+            "total": 9659,
+            "segments": [
+              { "label": "Failed", "value": 1689, "color": "#c91f1f" },
+              { "label": "Warning", "value": 681, "color": "#f6c22d" },
+              { "label": "Not available", "value": 36, "color": "#b9bcc4" },
+              { "label": "Passed", "value": 7253, "color": "#1f9d55" }
+            ]
+          }
+        },
+        {
+          "id": "compliance-score",
+          "name": "Compliance Score",
+          "text": "Overall compliance score: 82% across CIS, NIST and SOC 2 benchmarks.",
+          "type": "text",
+          "visible": false
+        },
+        {
+          "id": "top-misconfigs",
+          "name": "Top Misconfigurations",
+          "text": "Public storage buckets, unrestricted security groups and missing MFA lead this week.",
+          "type": "text",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "id": "cwpp",
+      "tab": "CWPP",
+      "name": "CWPP Dashboard",
+      "widgets": [
+        {
+          "id": "top-namespace-alerts",
+          "name": "Top 5 Namespace Specific Alerts",
+          "text": "",
+          "type": "empty",
+          "visible": true
+        },
+        {
+          "id": "workload-alerts",
+          "name": "Workload Alerts",
+          "text": "",
+          "type": "empty",
+          "visible": true
+        },
+        {
+          "id": "runtime-threats",
+          "name": "Runtime Threats",
+          "text": "14 suspicious process executions detected in the last 2 days.",
+          "type": "text",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "id": "image",
+      "tab": "Image",
+      "name": "Registry Scan",
+      "widgets": [
+        {
+          "id": "image-risk",
+          "name": "Image Risk Assessment",
+          "text": "",
+          "type": "stackedBar",
+          "visible": true,
+          "data": {
+            "totalLabel": "Total Vulnerabilities",
+            "total": 1470,
+            "segments": [
+              { "label": "Critical", "value": 9, "color": "#7a0c0c" },
+              { "label": "High", "value": 150, "color": "#d62828" },
+              { "label": "Medium", "value": 681, "color": "#ee8f2d" },
+              { "label": "Low", "value": 620, "color": "#f6c22d" },
+              { "label": "Unknown", "value": 10, "color": "#a9acb3" }
+            ]
+          }
+        },
+        {
+          "id": "image-security",
+          "name": "Image Security Issues",
+          "text": "",
+          "type": "stackedBar",
+          "visible": true,
+          "data": {
+            "totalLabel": "Total Images",
+            "total": 2,
+            "segments": [
+              { "label": "Critical", "value": 2, "color": "#7a0c0c" },
+              { "label": "High", "value": 2, "color": "#d62828" },
+              { "label": "Medium", "value": 2, "color": "#ee8f2d" },
+              { "label": "Low", "value": 1, "color": "#f6c22d" },
+              { "label": "Unknown", "value": 1, "color": "#a9acb3" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ticket",
+      "tab": "Ticket",
+      "name": "Ticket Overview",
+      "widgets": [
+        {
+          "id": "open-tickets",
+          "name": "Open Tickets",
+          "text": "23 open tickets, 5 breaching SLA today.",
+          "type": "text",
+          "visible": false
+        },
+        {
+          "id": "ticket-aging",
+          "name": "Ticket Aging",
+          "text": "Average ticket age is 6.4 days. Oldest open ticket is 31 days old.",
+          "type": "text",
+          "visible": false
+        }
+      ]
+    }
+  ]
+}
