@@ -7,7 +7,7 @@ const clone = (v) => JSON.parse(JSON.stringify(v));
 export const useDashboard = create(
   persist(
     (set) => ({
-      // Source of truth: categories -> widgets (seeded from dashboard.json)
+      
       categories: clone(seed.categories),
 
       // UI state
