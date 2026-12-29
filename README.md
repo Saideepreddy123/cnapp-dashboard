@@ -42,7 +42,7 @@ npm run build
 npm run preview
 ```
 
-## How to use
+
 
 - Click **+ Add Widget** inside a category (or **Add Widget +** at the top) to open the drawer.
 - Switch tabs (CSPM / CWPP / Image / Ticket), tick or untick widgets, then press **Confirm** (**Cancel** discards).

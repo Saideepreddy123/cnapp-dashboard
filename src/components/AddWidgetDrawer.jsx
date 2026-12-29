@@ -11,8 +11,8 @@ export default function AddWidgetDrawer() {
 
   const [tab, setTab] = useState(initialTab ?? categories[0].id);
   const [query, setQuery] = useState('');
-  const [draft, setDraft] = useState({}); // { widgetId: boolean }
-  const [pending, setPending] = useState([]); // new custom widgets, not yet saved
+  const [draft, setDraft] = useState({}); 
+  const [pending, setPending] = useState([]); 
   const [name, setName] = useState('');
   const [text, setText] = useState('');
 
